@@ -11,7 +11,7 @@
     <properties>
         <project.build.sourceEncoding>UTF-8</project.build.sourceEncoding>
         <java.version>25</java.version>
-        <kotlin.version>2.4.21</kotlin.version>
+        <kotlin.version>2.5.0</kotlin.version>
         <kotlin.compiler.jvmTarget>${java.version}</kotlin.compiler.jvmTarget>
         <kotlin.code.style>official</kotlin.code.style>
 
@@ -19,14 +19,14 @@
 
         <bouncycastle.version>1.87</bouncycastle.version>
         <exposed.version>1.6.1</exposed.version>
-        <grpc.version>1.85.1</grpc.version>
+        <grpc.version>1.86.0</grpc.version>
         <guava.version>33.8.0-jre</guava.version>
         <hoplite.version>3.0.7</hoplite.version>
         <jackson.version>2.23.0</jackson.version>
         <kmqtt.version>1.0.0</kmqtt.version>
-        <logback.version>1.6.6</logback.version>
+        <logback.version>1.6.8</logback.version>
         <logstash-encoder.version>9.0</logstash-encoder.version>
-        <micrometer.version>1.17.2</micrometer.version>
+        <micrometer.version>1.18.0</micrometer.version>
         <protobuf.version>4.36.2</protobuf.version>
         <slf4j.version>2.0.20</slf4j.version>
         <sqlite-jdbc.version>3.54.1.0</sqlite-jdbc.version>
